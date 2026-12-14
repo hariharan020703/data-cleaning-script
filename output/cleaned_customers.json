@@ -1,0 +1,74 @@
+[
+    {
+        "customer_id": "C001",
+        "name": "Asha Kumar",
+        "email": "asha.kumar@example.com",
+        "age": 29,
+        "city": "Chennai",
+        "signed_date": "2024-03-15"
+    },
+    {
+        "customer_id": "C002",
+        "name": "Rahul Mehta",
+        "email": "rahul.mehta@example.com",
+        "age": 35,
+        "city": "Mumbai",
+        "signed_date": "2023-11-02"
+    },
+    {
+        "customer_id": "C003",
+        "name": "Priya Nair",
+        "email": "priya.nair@example.org",
+        "age": 42,
+        "city": "Kochi",
+        "signed_date": "2022-07-19"
+    },
+    {
+        "customer_id": "C015",
+        "name": "Anitha Joseph",
+        "email": "anitha.joseph@example.com",
+        "age": 60,
+        "city": "Trichy",
+        "signed_date": "2021-12-25"
+    },
+    {
+        "customer_id": "C016",
+        "name": "Farhan Ali",
+        "email": "farhan.ali@example.co.in",
+        "age": 22,
+        "city": "Bhopal",
+        "signed_date": "2024-02-29"
+    },
+    {
+        "customer_id": "C017",
+        "name": "Deepa Krishnan",
+        "email": "deepa.k@example.com",
+        "age": 48,
+        "city": "Chennai",
+        "signed_date": "2023-01-31"
+    },
+    {
+        "customer_id": "C018",
+        "name": "Gopal Verma",
+        "email": "gopal.verma@example.com",
+        "age": 120,
+        "city": "Varanasi",
+        "signed_date": "2020-01-01"
+    },
+    {
+        "customer_id": "C019",
+        "name": "Ananya Bhat",
+        "email": "ananya.bhat@example.com",
+        "age": 1,
+        "city": "Mysuru",
+        "signed_date": "2024-12-01"
+    },
+    {
+        "customer_id": "C020",
+        "name": "Iyer, Ramesh",
+        "email": "ramesh.iyer@example.com",
+        "age": 39,
+        "city": "Chennai",
+        "signed_date": "2023-07-07"
+    }
+]

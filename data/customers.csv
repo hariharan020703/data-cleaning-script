@@ -1,0 +1,25 @@
+customer_id,name,email,age,city,signed_date
+C001,Asha Kumar,asha.kumar@example.com,29,Chennai,2024-03-15
+C002,Rahul Mehta,rahul.mehta@example.com,35,Mumbai,2023-11-02
+C003,Priya Nair,priya.nair@example.org,42,Kochi,2022-07-19
+C004,,ravi.shankar@example.com,31,Bengaluru,2024-01-10
+C005,Meena Iyer,meena.iyer.example.com,27,Coimbatore,2023-05-21
+C006,Arjun Das,arjun.das@example,38,Kolkata,2024-06-30
+C007,Kavya Reddy,kavya.reddy@example.com,abc,Hyderabad,2023-09-14
+C008,Vikram Singh,vikram.singh@example.com,0,Delhi,2022-12-01
+C009,Lakshmi Rao,lakshmi.rao@example.com,150,Pune,2024-02-11
+C010,Sanjay Patel,sanjay.patel@example.com,25.5,Ahmedabad,2023-08-08
+C011,Divya Menon,divya.menon@example.com,33,Thrissur,2024-02-30
+C012,Karthik Raja,karthik.raja@example.com,45,Madurai,15/03/2024
+C002,Rohan Gupta,rohan.gupta@example.com,30,Jaipur,2024-04-04
+,Neha Sharma,neha.sharma@example.com,26,Lucknow,2023-10-10
+C013,Suresh Babu,suresh.babu@example.com,51,,2022-03-03
+C014,   ,not-an-email,-5,Salem,2024-13-01
+C015,Anitha Joseph,anitha.joseph@example.com,60,Trichy,2021-12-25
+C016,Farhan Ali,farhan.ali@example.co.in,22,Bhopal,2024-02-29
+C017,  Deepa Krishnan  ,deepa.k@example.com, 48 ,Chennai,2023-01-31
+C003,Priya Nair,priya.nair@example.org,42,Kochi,2022-07-19
+C018,Gopal Verma,gopal.verma@example.com,120,Varanasi,2020-01-01
+C019,Ananya Bhat,ananya.bhat@example.com,1,Mysuru,2024-12-01
+C020,"Iyer, Ramesh",ramesh.iyer@example.com,39,Chennai,2023-07-07
+C021,Kiran Kumar,kiran.kumar@example.com,29

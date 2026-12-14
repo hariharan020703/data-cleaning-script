@@ -1,0 +1,23 @@
+2026-12-14 15:20:27,844 - INFO - Application started
+2026-12-14 15:20:27,845 - INFO - CSV file loaded: 24 records read
+2026-12-14 15:20:27,861 - WARNING - Row 5 rejected: name is empty
+2026-12-14 15:20:27,861 - WARNING - Row 6 rejected: email is invalid
+2026-12-14 15:20:27,861 - WARNING - Row 7 rejected: email is invalid
+2026-12-14 15:20:27,861 - WARNING - Row 8 rejected: age must be a number between 1 and 120
+2026-12-14 15:20:27,862 - WARNING - Row 9 rejected: age must be a number between 1 and 120
+2026-12-14 15:20:27,862 - WARNING - Row 10 rejected: age must be a number between 1 and 120
+2026-12-14 15:20:27,862 - WARNING - Row 11 rejected: age must be a number between 1 and 120
+2026-12-14 15:20:27,862 - WARNING - Row 12 rejected: signed_date must be a real date in YYYY-MM-DD format
+2026-12-14 15:20:27,863 - WARNING - Row 13 rejected: signed_date must be a real date in YYYY-MM-DD format
+2026-12-14 15:20:27,863 - WARNING - Row 14 rejected: duplicate customer_id
+2026-12-14 15:20:27,863 - WARNING - Row 15 rejected: customer_id is empty
+2026-12-14 15:20:27,864 - WARNING - Row 16 rejected: city is empty
+2026-12-14 15:20:27,864 - WARNING - Row 17 rejected: name is empty, email is invalid, age must be a number between 1 and 120, signed_date must be a real date in YYYY-MM-DD format
+2026-12-14 15:20:27,864 - WARNING - Row 21 rejected: duplicate customer_id
+2026-12-14 15:20:27,865 - WARNING - Row 25 rejected: city is empty, signed_date must be a real date in YYYY-MM-DD format
+2026-12-14 15:20:27,865 - INFO - Valid records: 9
+2026-12-14 15:20:27,865 - INFO - Rejected records: 15
+2026-12-14 15:20:27,870 - INFO - Saved 9 records to D:\GWC-FS-Projects\python-larning\customer-data-cleaner\output\cleaned_customers.json
+2026-12-14 15:20:27,872 - INFO - Saved 15 records to D:\GWC-FS-Projects\python-larning\customer-data-cleaner\output\rejected_customers.json
+2026-12-14 15:20:27,872 - INFO - Data cleaning completed
+2026-12-14 15:20:27,872 - INFO - Application finished

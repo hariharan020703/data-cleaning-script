@@ -1,0 +1,216 @@
+[
+    {
+        "row_number": 5,
+        "record": {
+            "customer_id": "C004",
+            "name": "",
+            "email": "ravi.shankar@example.com",
+            "age": "31",
+            "city": "Bengaluru",
+            "signed_date": "2024-01-10"
+        },
+        "reasons": [
+            "name is empty"
+        ]
+    },
+    {
+        "row_number": 6,
+        "record": {
+            "customer_id": "C005",
+            "name": "Meena Iyer",
+            "email": "meena.iyer.example.com",
+            "age": "27",
+            "city": "Coimbatore",
+            "signed_date": "2023-05-21"
+        },
+        "reasons": [
+            "email is invalid"
+        ]
+    },
+    {
+        "row_number": 7,
+        "record": {
+            "customer_id": "C006",
+            "name": "Arjun Das",
+            "email": "arjun.das@example",
+            "age": "38",
+            "city": "Kolkata",
+            "signed_date": "2024-06-30"
+        },
+        "reasons": [
+            "email is invalid"
+        ]
+    },
+    {
+        "row_number": 8,
+        "record": {
+            "customer_id": "C007",
+            "name": "Kavya Reddy",
+            "email": "kavya.reddy@example.com",
+            "age": "abc",
+            "city": "Hyderabad",
+            "signed_date": "2023-09-14"
+        },
+        "reasons": [
+            "age must be a number between 1 and 120"
+        ]
+    },
+    {
+        "row_number": 9,
+        "record": {
+            "customer_id": "C008",
+            "name": "Vikram Singh",
+            "email": "vikram.singh@example.com",
+            "age": "0",
+            "city": "Delhi",
+            "signed_date": "2022-12-01"
+        },
+        "reasons": [
+            "age must be a number between 1 and 120"
+        ]
+    },
+    {
+        "row_number": 10,
+        "record": {
+            "customer_id": "C009",
+            "name": "Lakshmi Rao",
+            "email": "lakshmi.rao@example.com",
+            "age": "150",
+            "city": "Pune",
+            "signed_date": "2024-02-11"
+        },
+        "reasons": [
+            "age must be a number between 1 and 120"
+        ]
+    },
+    {
+        "row_number": 11,
+        "record": {
+            "customer_id": "C010",
+            "name": "Sanjay Patel",
+            "email": "sanjay.patel@example.com",
+            "age": "25.5",
+            "city": "Ahmedabad",
+            "signed_date": "2023-08-08"
+        },
+        "reasons": [
+            "age must be a number between 1 and 120"
+        ]
+    },
+    {
+        "row_number": 12,
+        "record": {
+            "customer_id": "C011",
+            "name": "Divya Menon",
+            "email": "divya.menon@example.com",
+            "age": "33",
+            "city": "Thrissur",
+            "signed_date": "2024-02-30"
+        },
+        "reasons": [
+            "signed_date must be a real date in YYYY-MM-DD format"
+        ]
+    },
+    {
+        "row_number": 13,
+        "record": {
+            "customer_id": "C012",
+            "name": "Karthik Raja",
+            "email": "karthik.raja@example.com",
+            "age": "45",
+            "city": "Madurai",
+            "signed_date": "15/03/2024"
+        },
+        "reasons": [
+            "signed_date must be a real date in YYYY-MM-DD format"
+        ]
+    },
+    {
+        "row_number": 14,
+        "record": {
+            "customer_id": "C002",
+            "name": "Rohan Gupta",
+            "email": "rohan.gupta@example.com",
+            "age": "30",
+            "city": "Jaipur",
+            "signed_date": "2024-04-04"
+        },
+        "reasons": [
+            "duplicate customer_id"
+        ]
+    },
+    {
+        "row_number": 15,
+        "record": {
+            "customer_id": "",
+            "name": "Neha Sharma",
+            "email": "neha.sharma@example.com",
+            "age": "26",
+            "city": "Lucknow",
+            "signed_date": "2023-10-10"
+        },
+        "reasons": [
+            "customer_id is empty"
+        ]
+    },
+    {
+        "row_number": 16,
+        "record": {
+            "customer_id": "C013",
+            "name": "Suresh Babu",
+            "email": "suresh.babu@example.com",
+            "age": "51",
+            "city": "",
+            "signed_date": "2022-03-03"
+        },
+        "reasons": [
+            "city is empty"
+        ]
+    },
+    {
+        "row_number": 17,
+        "record": {
+            "customer_id": "C014",
+            "name": "   ",
+            "email": "not-an-email",
+            "age": "-5",
+            "city": "Salem",
+            "signed_date": "2024-13-01"
+        },
+        "reasons": [
+            "name is empty",
+            "email is invalid",
+            "age must be a number between 1 and 120",
+            "signed_date must be a real date in YYYY-MM-DD format"
+        ]
+    },
+    {
+        "row_number": 21,
+        "record": {
+            "customer_id": "C003",
+            "name": "Priya Nair",
+            "email": "priya.nair@example.org",
+            "age": "42",
+            "city": "Kochi",
+            "signed_date": "2022-07-19"
+        },
+        "reasons": [
+            "duplicate customer_id"
+        ]
+    },
+    {
+        "row_number": 25,
+        "record": {
+            "customer_id": "C021",
+            "name": "Kiran Kumar",
+            "email": "kiran.kumar@example.com",
+            "age": "29",
+            "city": null,
+            "signed_date": null
+        },
+        "reasons": [
+            "city is empty",
+            "signed_date must be a real date in YYYY-MM-DD format"
+        ]
+    }
+]
